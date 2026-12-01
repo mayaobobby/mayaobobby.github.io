@@ -6,72 +6,147 @@ author_profile: true
 classes: wide
 ---
 
-<h3>Quantum Hardware Security and Applications</h3>
-My research focuses on practical hardware security primitives in quantum analogue, which refer to designing and implementing hardware-based security features with quantum mechanical systems against various threats and attacks. Our research follows two questions: 
-<ul>
-    <li>How can quantum mechanical systems enhance the security of existing hardware security primitives? </li>
-    <li>How can hardware security primitives protect quantum computing systems?</li>
-</ul>
-We give the answers by studying two different types of hardware security primitives with quantum mechanical systems, from constructions to applications: Physical Unclonable Function (PUF) and Trusted Execution Environments (TEE).
-<br><br>
-Publications:
-<ul>
-    <li>Yao Ma, Elham Kashefi, Myrto Arapinis, Kaushik Chakraborty, Marc Kaplan. QEnclave - A practical solution for secure quantum cloud computing. npj Quantum Infomration, 8, 128, 2022. <a href=https://doi.org/10.1038/s41534-022-00612-5>doi.org/10.1038/s41534-022-00612-5</a></li>
-    <li>Kaushik Chakraborty, Mina Doosti, Yao Ma, Chirag Wadhwa, Myrto Arapinis, Elham Kashefi. Quantum Lock: A Provable Quantum Communication Advantage. Quantum, vol.7, page 1014, 2023. <a href=https://doi.org/10.22331/q-2023-05-23-1014>doi.org/10.22331/q-2023-05-23-1014</a></li>
-</ul>
+<style>
+  /* Page-scoped styles for the research page */
+  .research { font-size: 0.85em; line-height: 1.55; }
+  .research p { margin: 0 0 0.8em; }
 
-<br><br>
-Patent:
-<ul>
-    <li>Yao Ma, Marc Kaplan. Method and server for delegated quantum computing using a hardware enclave. <a href=https://patentsgazette.uspto.gov/week41/OG/html/1551-2/US12762460-20261013.html>(Grant)</a></li>
-</ul>
+  /* Overview cards */
+  .research .themes { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.8em; margin: 1em 0 2em; }
+  .research .theme-card { display: block; padding: 0.8em 1em; border: 1px solid #e6e8e9; border-left: 4px solid #52adc8; border-radius: 4px; text-decoration: none; color: inherit; }
+  .research .theme-card:hover { background: #f6f8f9; }
+  .research .theme-card strong { display: block; font-size: 1.05em; margin-bottom: 0.2em; color: #3d4144; }
+  .research .theme-card span { font-size: 0.85em; color: #7a8288; }
 
-<br><br>
-Talks:
-<ul>
-    <li>QEnclave - A practical solution for secure quantum cloud computing
-    <ul>
-        <li>Contributed Talks: The International Conference on Quantum Communication (ICQOM) 2021.</li>
-    </ul>
-    </li>
-    <li>Quantum Lock: A Provable Quantum Communication Advantage.
-    <ul>
-        <li>Contributed Talks: QCrypt 2022, Quantum Information and the Frontiers of Quantum Theory 2022.</li>
-    </ul>
-    </li>
-</ul>
+  /* Theme sections */
+  .research h2 { margin-top: 1.6em; font-size: 1.35em; scroll-margin-top: 1em; }
+  .research h4 { margin: 1.4em 0 0.5em; font-size: 0.8em; text-transform: uppercase; letter-spacing: 0.06em; color: #7a8288; }
+  .research .tags { margin: 0 0 0.6em; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 0.35em; }
+  .research .tags li { margin: 0; padding: 0.1em 0.6em; font-size: 0.75em; background: #f2f3f3; border-radius: 1em; color: #494e52; }
 
-<h3>Quantum-Safe Cryptography in Distributued Systems</h3>
-My research also focuses on the design and analysis of quantum-safe cryptographic protocols in distributed systems. Specifically, I am interested in exploring the integration of lattice-based cryptography and relativistic cryptographic principles to develop secure and practical solutions for financial applications in distributed computing environments.
-<br><br>
-Publications:
-<ul>
-    <li>Yao Ma, Wen Yu Kon, Jefferson Chu, Kevin Han Yong Loh, Kaushik Chakraborty, Charles Lim. Quantum-Safe Identity Verification using Relativistic Zero-Knowledge Proof Systems. <a href=https://doi.org/10.48550/arXiv.2507.14324>doi.org/10.48550/arXiv.2507.14324</a></li>
-    <li>Wei-Zhu Yeoh, Naresh Goud Boddu, Yao Ma, Shaltiel Eloul, Giulio Golinelli, Yash Satsangi, Rob Otter, Kaushik Chakraborty. A Practical Post-Quantum Distributed Ledger Protocol for Financial Institutions. ACM Conference on Post-Quantum and Quantum-based Security (PQQS) 2026. <a href=https://dl.acm.org/doi/10.1145/3839338.3857254>doi.org/10.1145/3839338.3857254</a></li>
-</ul>
+  /* Entries */
+  .research .entries { margin: 0; padding: 0; list-style: none; }
+  .research .entries > li { margin: 0 0 0.9em; padding-left: 0.8em; border-left: 2px solid #e6e8e9; }
+  .research .entry-title { font-weight: 600; color: #3d4144; }
+  .research .meta { display: block; font-size: 0.85em; color: #7a8288; }
+  .research .meta strong { color: #494e52; }
+  .research .venue { font-style: italic; }
+  .research .links a, .research .badge { display: inline-block; margin-right: 0.3em; padding: 0 0.45em; font-size: 0.8em; border: 1px solid currentColor; border-radius: 3px; text-decoration: none; line-height: 1.5; }
+  .research .badge { border-color: #c9cdd0; color: #7a8288; }
+  .research .badge.granted { border-color: #3fa63f; color: #3fa63f; }
+  .research .appno { font-size: 0.8em; color: #7a8288; }
+  .research .talk { font-size: 0.85em; color: #7a8288; }
+  .research .talk::before { content: "🎤 "; }
+</style>
 
-<br><br>
-Patents:
-<ul>
-    <li>Wen Yu Kon, Yao Ma, Ignatius William Primaatamaja, Kaushik Chakraborty, Charles Lim, Marco Pistoia. Systems and methods for relativistic zero-knowledge proof-based message authentication. (Application)</li>
-    <li>Kaiyan Shi, Omar Amer, Kaushik Chakraborty, Charles Lim, Marco Pistoia, Yao Ma. Systems and methods for relativistic zero-knowledge proof of knowledge for short integer solution problem. (Application)</li>
-    <li>Yao Ma, Kaushik Chakraborty, Jefferson Chu, Omar Amer, Kaiyan Shi, Charles Lim, Marco Pistoia. Systems and methods for multi-party authentication using relativistic zero-knowledge proofs in joint account transactions and delegated transactions. <a href=https://patents.google.com/patent/US20260245078A1/en>(Application)</a></li>
-    <li>Kevin Loh, Yao Ma, Kaushik Chakraborty, Charles Lim, Marco Pistoia. Systems and methods for large modular multiplication using streaming interfaces. <a href=https://patents.google.com/patent/US20260023527A1/en>(Application)</a></li>
-</ul>
+<div class="research">
 
-<br><br>
-Talks:
-<ul>
-    <li>Quantum-Safe Identity Verification using Relativistic Zero-Knowledge Proof Systems.
-    <ul>
-        <li>Research Seminars: HKU, CUHK, Quantum Science Center (Greater Bay Area) </li>
-    </ul>
-    </li>
-    <li>A Practical Post-Quantum Distributed Ledger Protocol for Financial Institutions.
-    <ul>
-        <li>Contributed Talk: ACM Conference on Post-Quantum and Quantum-based Security (PQQS) 2026.</li>
-    </ul>
-    </li>
-</ul>
+<p>My research sits at the intersection of quantum information and practical security, organised around two themes:</p>
+
+<!--
+<div class="themes">
+  <a class="theme-card" href="#quantum-hardware-security">
+    <strong>Quantum Hardware Security</strong>
+    <span>Quantum PUFs and TEEs, from constructions to applications</span>
+  </a>
+  <a class="theme-card" href="#quantum-safe-distributed">
+    <strong>Quantum-Safe Distributed Systems</strong>
+    <span>Lattice-based and relativistic cryptography for finance</span>
+  </a>
+</div>
+-->
 
 
+<!-- ============ Theme 1 ============ -->
+<h2 id="quantum-hardware-security">Quantum Hardware Security and Applications</h2>
+
+<ul class="tags">
+  <li>Quantum Computation</li>
+  <li>Quantum Communication</li>
+  <li>Physical Unclonable Functions</li>
+  <li>Trusted Execution Environments</li>
+</ul>
+
+<p>I design hardware security primitives with quantum mechanical systems, guided by two questions:
+<em>How can quantum systems strengthen existing hardware security primitives?</em> and
+<em>How can hardware security primitives protect quantum computing systems?</em>
+I study both through two primitives, Physical Unclonable Functions (PUFs) and Trusted Execution Environments (TEEs), from constructions to applications.</p>
+
+<h4>Publications</h4>
+<ul class="entries">
+  <li>
+    <span class="entry-title">QEnclave – A practical solution for secure quantum cloud computing</span>
+    <span class="meta"><strong>Yao Ma</strong>, Elham Kashefi, Myrto Arapinis, Kaushik Chakraborty, Marc Kaplan · <span class="venue">npj Quantum Information</span> 8, 128, 2022</span>
+    <span class="links"><a href="https://doi.org/10.1038/s41534-022-00612-5">DOI</a></span>
+    <span class="talk">Contributed talk: ICQOM 2021</span>
+  </li>
+  <li>
+    <span class="entry-title">Quantum Lock: A Provable Quantum Communication Advantage</span>
+    <span class="meta">Kaushik Chakraborty, Mina Doosti, <strong>Yao Ma</strong>, Chirag Wadhwa, Myrto Arapinis, Elham Kashefi · <span class="venue">Quantum</span> 7, 1014, 2023</span>
+    <span class="links"><a href="https://doi.org/10.22331/q-2023-05-23-1014">DOI</a></span>
+    <span class="talk">Contributed talks: QCrypt 2022, Quantum Information and the Frontiers of Quantum Theory 2022</span>
+  </li>
+</ul>
+
+<h4>Patents</h4>
+<ul class="entries">
+  <li>
+    <span class="entry-title">Method and server for delegated quantum computing using a hardware enclave</span>
+    <span class="meta"><strong>Yao Ma</strong>, Marc Kaplan</span>
+    <span class="badge granted">Granted</span><span class="links"><a href="https://patentsgazette.uspto.gov/week41/OG/html/1551-2/US12762460-20261013.html">US12762460</a></span>
+  </li>
+</ul>
+
+<!-- ============ Theme 2 ============ -->
+<h2 id="quantum-safe-distributed">Quantum-Safe Cryptography in Distributed Systems</h2>
+
+<ul class="tags">
+  <li>Lattice-based Cryptography</li>
+  <li>Relativistic Cryptography</li>
+  <li>Zero-Knowledge Proofs</li>
+  <li>Financial Applications</li>
+</ul>
+
+<p>I design and analyse quantum-safe cryptographic protocols for distributed systems, combining lattice-based cryptography with relativistic cryptographic principles to build secure and practical solutions for financial applications.</p>
+
+<h4>Publications</h4>
+<ul class="entries">
+  <li>
+    <span class="entry-title">A Practical Post-Quantum Distributed Ledger Protocol for Financial Institutions</span>
+    <span class="meta">Wei-Zhu Yeoh, Naresh Goud Boddu, <strong>Yao Ma</strong>, Shaltiel Eloul, Giulio Golinelli, Yash Satsangi, Rob Otter, Kaushik Chakraborty · <span class="venue">ACM Conference on Post-Quantum and Quantum-based Security (PQQS)</span> 2026</span>
+    <span class="links"><a href="https://dl.acm.org/doi/10.1145/3839338.3857254">DOI</a></span>
+    <span class="talk">Contributed talk: PQQS 2026</span>
+  </li>
+  <li>
+    <span class="entry-title">Quantum-Safe Identity Verification using Relativistic Zero-Knowledge Proof Systems</span>
+    <span class="meta"><strong>Yao Ma</strong>, Wen Yu Kon, Jefferson Chu, Kevin Han Yong Loh, Kaushik Chakraborty, Charles Lim · <span class="venue">Preprint</span></span>
+    <span class="links"><a href="https://doi.org/10.48550/arXiv.2507.14324">arXiv</a></span>
+    <span class="talk">Research seminars: HKU, CUHK, Quantum Science Center (Greater Bay Area)</span>
+  </li>
+</ul>
+
+<h4>Patents</h4>
+<ul class="entries">
+  <li>
+    <span class="entry-title">Systems and methods for multi-party authentication using relativistic zero-knowledge proofs in joint account transactions and delegated transactions</span>
+    <span class="meta"><strong>Yao Ma</strong>, Kaushik Chakraborty, Jefferson Chu, Omar Amer, Kaiyan Shi, Charles Lim, Marco Pistoia</span>
+    <span class="badge">Application</span><span class="links"><a href="https://patents.google.com/patent/US20260245078A1/en">US Appl. No. 19/058,645</a></span>
+  </li>
+  <li>
+    <span class="entry-title">Systems and methods for relativistic zero-knowledge proof-based message authentication</span>
+    <span class="meta">Wen Yu Kon, <strong>Yao Ma</strong>, Ignatius William Primaatamaja, Kaushik Chakraborty, Charles Lim, Marco Pistoia</span>
+    <span class="badge">Application</span><span class="appno">US Appl. No. 19/193,006</span>
+  </li>
+  <li>
+    <span class="entry-title">Systems and methods for relativistic zero-knowledge proof of knowledge for short integer solution problem</span>
+    <span class="meta">Kaiyan Shi, Omar Amer, Kaushik Chakraborty, Charles Lim, Marco Pistoia, <strong>Yao Ma</strong></span>
+    <span class="badge">Application</span><span class="appno">US Appl. No. 19/071,533</span>
+  </li>
+  <li>
+    <span class="entry-title">Systems and methods for large modular multiplication using streaming interfaces</span>
+    <span class="meta">Kevin Loh, <strong>Yao Ma</strong>, Kaushik Chakraborty, Charles Lim, Marco Pistoia</span>
+    <span class="badge">Application</span><span class="links"><a href="https://patents.google.com/patent/US20260023527A1/en">US Appl. No. 18/775,519</a></span>
+  </li>
+</ul>
+
+</div>
