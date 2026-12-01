@@ -1,0 +1,19 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Preview site (Jekyll)",
+      "type": "shell",
+      "command": "bundle exec jekyll serve --livereload --open-url",
+      "options": {
+        "env": {
+          "PATH": "/opt/homebrew/opt/ruby/bin:${env:PATH}"
+        }
+      },
+      "isBackground": true,
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "panel": "dedicated" },
+      "problemMatcher": []
+    }
+  ]
+}
