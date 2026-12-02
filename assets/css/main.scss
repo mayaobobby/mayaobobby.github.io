@@ -5,5 +5,12 @@ search: false
 
 @charset "utf-8";
 
+// Site-wide beige palette (overrides theme defaults)
+$background-color: #f5f0e6;
+$footer-background-color: #ebe3d3;
+$border-color: #e0d7c6;
+$code-background-color: #efe8da;
+$form-background-color: #ebe3d3;
+
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
